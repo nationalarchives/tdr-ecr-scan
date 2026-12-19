@@ -2,7 +2,7 @@ import sbt._
 
 object Dependencies {
 
-  private val nettyVersion = "4.1.142.Final"
+  private val nettyVersion = "4.2.22.Final"
 
   lazy val nettyOverrides: Seq[ModuleID] = Seq(
     "netty-buffer",
